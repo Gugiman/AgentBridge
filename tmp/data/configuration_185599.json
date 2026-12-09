@@ -1,0 +1,3464 @@
+{
+ "code": "6NT5GG1WH",
+ "shareUrl": "http://localhost:10030/code:6NT5GG1WH?_language=de_DE&_channel=_default&_customernumber=e3778fc4f10cdec85a727b69baaf74dd",
+ "name": null,
+ "item": {
+  "identifier": "185599",
+  "parentItemIdentifier": "185599",
+  "settings": {
+   "visualizationCreator": "3dScene",
+   "visualizationDesigner": "3dScene"
+  },
+  "configurationModes": [
+   {
+    "identifier": "creator",
+    "itemStatus": {
+     "identifier": "available",
+     "item_available": true
+    }
+   },
+   {
+    "identifier": "designer",
+    "itemStatus": {
+     "identifier": "not_available",
+     "item_available": false
+    }
+   }
+  ],
+  "title": "Glatte Tür Weißlack 3.0",
+  "abstract": "",
+  "description": "",
+  "detailImage": "",
+  "thumbnail": "",
+  "attributes": [
+   {
+    "attribute_id": null,
+    "identifier": "itemType",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "string",
+    "values": [
+     {
+      "value": "door",
+      "translated_value": "door"
+     }
+    ],
+    "title": "{itemType}"
+   },
+   {
+    "attribute_id": null,
+    "identifier": "isPromotionalPrice",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "boolean",
+    "values": [
+     {
+      "value": false,
+      "translated_value": false
+     }
+    ],
+    "title": "{isPromotionalPrice}"
+   },
+   {
+    "attribute_id": null,
+    "identifier": "articleType",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "number",
+    "values": [
+     {
+      "value": 1,
+      "translated_value": "1"
+     }
+    ],
+    "title": "Artikelart"
+   },
+   {
+    "attribute_id": null,
+    "identifier": "deliveryTime",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "number",
+    "values": [
+     {
+      "value": 1,
+      "translated_value": "1"
+     }
+    ],
+    "title": "Standard Lieferzeit"
+   },
+   {
+    "attribute_id": null,
+    "identifier": "discountGroup",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "string",
+    "values": [
+     {
+      "value": "110-200-100",
+      "translated_value": "110-200-100"
+     }
+    ],
+    "title": "Rabattgruppe"
+   },
+   {
+    "attribute_id": null,
+    "identifier": "texture",
+    "translated_title": null,
+    "texts": null,
+    "attributedatatype": "image",
+    "values": [
+     {
+      "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/Texturen/Wei%C3%9Flack/Wei%C3%9Flack_3.0.jpg",
+      "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/Texturen/Wei%C3%9Flack/Wei%C3%9Flack_3.0.jpg"
+     }
+    ],
+    "title": "{texture}"
+   }
+  ],
+  "price": 203,
+  "netPrice": 0,
+  "stock": [],
+  "minimumOrderAmount": 1,
+  "itemGroup": null,
+  "callToAction": "addToCart",
+  "itemclassifications": [],
+  "basePrice": "203,00 €",
+  "netBasePrice": "117,74 €"
+ },
+ "optionclassifications": [
+  {
+   "identifier": "doorausfuehrung",
+   "title": "Ausführung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 1,
+   "selectedoptions": [
+    {
+     "identifier": "185604",
+     "title": "Volles Türblatt",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 4,
+         "value": 4,
+         "translated_value": "4",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246101,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Ausf%C3%BChrung/Stumpfeinschlagend/Glatte%20T%C3%BCren/Stumpfeinschlagende_T%C3%BCr_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Ausf%C3%BChrung/Stumpfeinschlagend/Glatte%20T%C3%BCren/Stumpfeinschlagende_T%C3%BCr_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246102,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Ausf%C3%BChrung/Stumpfeinschlagend/Glatte%20T%C3%BCren/Stumpfeinschlagende_T%C3%BCr_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Ausf%C3%BChrung/Stumpfeinschlagend/Glatte%20T%C3%BCren/Stumpfeinschlagende_T%C3%BCr_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185604.jpg",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 11,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "dooranschlag",
+   "title": "Anschlag",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 2,
+   "selectedoptions": [
+    {
+     "identifier": "185617",
+     "title": "DIN L",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "DIN",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 43,
+         "value": "L",
+         "translated_value": "L",
+         "translations": []
+        }
+       ],
+       "attribute_id": "43",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 40,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      },
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 2,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorhoehe",
+   "title": "Höhe",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 3,
+   "selectedoptions": [
+    {
+     "identifier": "185620",
+     "title": "1972 mm",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 10,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorbreite",
+   "title": "Breite",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 4,
+   "selectedoptions": [
+    {
+     "identifier": "185734",
+     "title": "834 mm",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 8,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorschlossbohrung",
+   "title": "Schloßbohrung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 5,
+   "selectedoptions": [
+    {
+     "identifier": "185751",
+     "title": "ohne Schlüssellochbohrung",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 39690,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Sonderausf%C3%BChrungen/Ohne_Schl%C3%BCssellochbohrung_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Sonderausf%C3%BChrungen/Ohne_Schl%C3%BCssellochbohrung_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 39691,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Sonderausf%C3%BChrungen/Ohne_Schl%C3%BCssellochbohrung_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Standard-T%C3%BCrblatt/Sonderausf%C3%BChrungen/Ohne_Schl%C3%BCssellochbohrung_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185751.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 2,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doormittellage",
+   "title": "MIttellage",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 6,
+   "selectedoptions": [
+    {
+     "identifier": "185754",
+     "title": "Röhrenspaneinlage",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185754.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 1,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorkante",
+   "title": "Kante",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 7,
+   "selectedoptions": [
+    {
+     "identifier": "185757",
+     "title": "Protect-Kante 0,8mm Weißlack 3.0",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246286,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/T%C3%BCrkanten/Stumpfeinschlagend_T%C3%BCrblattkante_Wei%C3%9Flack_3.0_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/T%C3%BCrkanten/Stumpfeinschlagend_T%C3%BCrblattkante_Wei%C3%9Flack_3.0_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246287,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/T%C3%BCrkanten/Stumpfeinschlagend_T%C3%BCrblattkante_Wei%C3%9Flack_3.0_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/T%C3%BCrkanten/Stumpfeinschlagend_T%C3%BCrblattkante_Wei%C3%9Flack_3.0_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185757.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 3,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorbaender",
+   "title": "Bänder",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 8,
+   "selectedoptions": [
+    {
+     "identifier": "185748",
+     "title": "Bandfräsung für stumpfes Türband",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 1,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorsonderausfuehrung",
+   "title": "Sonderausführung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": true,
+   "is_mandatory": true,
+   "sequenceNumber": 9,
+   "selectedoptions": [
+    {
+     "identifier": "185765",
+     "title": "keine Sonderausführung",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 20,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "doorzubehoer",
+   "title": "Zubehör",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 10,
+   "selectedoptions": [
+    {
+     "identifier": "185791",
+     "title": "Magnetschloss kurz, Nickelsilber, lose beigelegt",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "priceType",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 130,
+         "value": "postPercent",
+         "translated_value": "postPercent",
+         "translations": []
+        }
+       ],
+       "attribute_id": "7",
+       "translated_title": "prePercent",
+       "texts": [
+        {
+         "id": 4,
+         "language": "de_DE",
+         "title": "prePercent"
+        }
+       ]
+      },
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 2,
+         "value": 0,
+         "translated_value": "0",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246453,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schl%C3%B6sser/Magnetschloss_kurz_Nirosta_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schl%C3%B6sser/Magnetschloss_kurz_Nirosta_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 246454,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schl%C3%B6sser/Magnetschloss_kurz_Nirosta_kurz_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schl%C3%B6sser/Magnetschloss_kurz_Nirosta_kurz_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 35,
+     "netPrice": 0,
+     "priceFormatted": "35,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185791.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 14,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 35,
+   "netPrice": 20.300000000000004,
+   "priceFormatted": "35,00 €",
+   "netPriceFormatted": "20,30 €"
+  },
+  {
+   "identifier": "doorstandardglas",
+   "title": "Standardglas",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 11,
+   "selectedoptions": [
+    {
+     "identifier": "181769",
+     "title": "kein Standardglas",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 91,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "frame",
+   "title": "Ausführung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 12,
+   "selectedoptions": [
+    {
+     "identifier": "empty_frame",
+     "title": "{empty_frame}",
+     "abstract": "",
+     "description": "",
+     "attributes": [],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": false,
+     "hasNetPrice": false
+    }
+   ],
+   "optionsCount": 3,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framekante",
+   "title": "Kante",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 13,
+   "selectedoptions": [
+    {
+     "identifier": "185807",
+     "title": "Designkante 70mm",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 4,
+         "value": 4,
+         "translated_value": "4",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247214,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Stumpfeinschlagend_DK_70_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Stumpfeinschlagend_DK_70_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247215,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Stumpfeinschlagend_DK_70_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Stumpfeinschlagend_DK_70_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/185807.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 2,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "frameanschlag",
+   "title": "Anschlag",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 14,
+   "selectedoptions": [
+    {
+     "identifier": "185816",
+     "title": "DIN L",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "DIN",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 43,
+         "value": "L",
+         "translated_value": "L",
+         "translations": []
+        }
+       ],
+       "attribute_id": "43",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 40,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      },
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 2,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framehoehe",
+   "title": "Höhe",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 15,
+   "selectedoptions": [
+    {
+     "identifier": "185819",
+     "title": "1972 mm",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 6,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framebreite",
+   "title": "Breite",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 16,
+   "selectedoptions": [
+    {
+     "identifier": "185869",
+     "title": "834 mm",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 5,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framewandstaerke",
+   "title": "Wandstärke",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 17,
+   "selectedoptions": [
+    {
+     "identifier": "185893",
+     "title": "140 mm (135 - 155 mm)",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 4,
+         "value": 4,
+         "translated_value": "4",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 35,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framebaender",
+   "title": "Bänder",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 18,
+   "selectedoptions": [
+    {
+     "identifier": "186065",
+     "title": "K8080 3D F1-farbig",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "priceType",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 130,
+         "value": "postPercent",
+         "translated_value": "postPercent",
+         "translations": []
+        }
+       ],
+       "attribute_id": "7",
+       "translated_title": "prePercent",
+       "texts": [
+        {
+         "id": 4,
+         "language": "de_DE",
+         "title": "prePercent"
+        }
+       ]
+      },
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247416,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/B%C3%A4nder/Edelstahl/Stumpfeinschlagend_Tectusband_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/B%C3%A4nder/Edelstahl/Stumpfeinschlagend_Tectusband_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247417,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/B%C3%A4nder/Edelstahl/Stumpfeinschlagend_Tectusband_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/B%C3%A4nder/Edelstahl/Stumpfeinschlagend_Tectusband_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 90,
+     "netPrice": 0,
+     "priceFormatted": "90,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/186065.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 4,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framesonderausfuehrung",
+   "title": "Sonderausführung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": true,
+   "is_mandatory": true,
+   "sequenceNumber": 19,
+   "selectedoptions": [
+    {
+     "identifier": "186070",
+     "title": "Bandtasche für verd. liegende Bänder verzinkt",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247448,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Sonderausf%C3%BChrung/Stumpfeinschlagend_Bandtasche_Tectus_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Sonderausf%C3%BChrung/Stumpfeinschlagend_Bandtasche_Tectus_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247449,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Sonderausf%C3%BChrung/Stumpfeinschlagend_Bandtasche_Tectus_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Zargen/Sonderausf%C3%BChrung/Stumpfeinschlagend_Bandtasche_Tectus_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/186070.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 1,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "framezubehoer",
+   "title": "Zubehör",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 20,
+   "selectedoptions": [
+    {
+     "identifier": "186074",
+     "title": "Kurzschließblech für Magnetschloss Nickelsilber lose",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "priceType",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 130,
+         "value": "postPercent",
+         "translated_value": "postPercent",
+         "translations": []
+        }
+       ],
+       "attribute_id": "7",
+       "translated_title": "prePercent",
+       "texts": [
+        {
+         "id": 4,
+         "language": "de_DE",
+         "title": "prePercent"
+        }
+       ]
+      },
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247457,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schlie%C3%9Fbleche/Nirosta/Magnetschlie%C3%9Fblech_kurz_Nirosta_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schlie%C3%9Fbleche/Nirosta/Magnetschlie%C3%9Fblech_kurz_Nirosta_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 247458,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schlie%C3%9Fbleche/Nirosta/Magnetschlie%C3%9Fblech_kurz_Nirosta_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Schlie%C3%9Fbleche/Nirosta/Magnetschlie%C3%9Fblech_kurz_Nirosta_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 45,
+     "netPrice": 0,
+     "priceFormatted": "45,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/186074.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 7,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "knob",
+   "title": "Türgriff",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 21,
+   "selectedoptions": [
+    {
+     "identifier": "empty_knob",
+     "title": "{empty_knob}",
+     "abstract": "",
+     "description": "",
+     "attributes": [],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": null,
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": false,
+     "hasNetPrice": false
+    }
+   ],
+   "optionsCount": 2,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "knoboberflaeche",
+   "title": "Oberfläche",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 22,
+   "selectedoptions": [
+    {
+     "identifier": "181950",
+     "title": "Edelstahl",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/181950.jpg",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 5,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "knobmodelllinie",
+   "title": "Modell-Linie",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 23,
+   "selectedoptions": [
+    {
+     "identifier": "182036",
+     "title": "Rosetten rund",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40653,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Dr%C3%BCckerrosette_Rund_Edelstahl_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Dr%C3%BCckerrosette_Rund_Edelstahl_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40654,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Dr%C3%BCckerrosette_Rund_Edelstahl_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Dr%C3%BCckerrosette_Rund_Edelstahl_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/182036.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 13,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "knobgriffart",
+   "title": "Griffart",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 24,
+   "selectedoptions": [
+    {
+     "identifier": "182040",
+     "title": "Baltrum",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "priceType",
+       "title": null,
+       "attributedatatype": "string",
+       "values": [
+        {
+         "id": 7,
+         "value": "prePercent",
+         "translated_value": "prePercent",
+         "translations": []
+        }
+       ],
+       "attribute_id": "7",
+       "translated_title": "prePercent",
+       "texts": [
+        {
+         "id": 4,
+         "language": "de_DE",
+         "title": "prePercent"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40686,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/T%C3%BCrgriffe/Edelstahl/Baltrum_Edelstahl_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/T%C3%BCrgriffe/Edelstahl/Baltrum_Edelstahl_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40687,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/T%C3%BCrgriffe/Edelstahl/Baltrum_Edelstahl_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/T%C3%BCrgriffe/Edelstahl/Baltrum_Edelstahl_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 13.91,
+     "netPrice": 0,
+     "priceFormatted": "13,91 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/182040.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 36,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  },
+  {
+   "identifier": "knobgriffausfuehrung",
+   "title": "Griffausführung",
+   "description": "",
+   "attributes": [],
+   "thumbnail": null,
+   "minimumOrderAmount": null,
+   "is_multiselect": false,
+   "is_mandatory": true,
+   "sequenceNumber": 25,
+   "selectedoptions": [
+    {
+     "identifier": "182044",
+     "title": "BB-Ausführung",
+     "abstract": "",
+     "description": "",
+     "attributes": [
+      {
+       "identifier": "articleType",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "3",
+       "translated_title": "Artikelart",
+       "texts": [
+        {
+         "id": 1,
+         "language": "de_DE",
+         "title": "Artikelart"
+        }
+       ]
+      },
+      {
+       "identifier": "defaultDeliveryTime",
+       "title": null,
+       "attributedatatype": "number",
+       "values": [
+        {
+         "id": 3,
+         "value": 1,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "10",
+       "translated_title": "Lieferzeit",
+       "texts": [
+        {
+         "id": 7,
+         "language": "de_DE",
+         "title": "Lieferzeit"
+        }
+       ]
+      },
+      {
+       "identifier": "promoPriceAllowed",
+       "title": null,
+       "attributedatatype": "boolean",
+       "values": [
+        {
+         "id": 3,
+         "value": true,
+         "translated_value": "1",
+         "translations": []
+        }
+       ],
+       "attribute_id": "11",
+       "translated_title": "Sonderrabattfähig",
+       "texts": [
+        {
+         "id": 8,
+         "language": "de_DE",
+         "title": "Sonderrabattfähig"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinL",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40840,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Schlossrosette_Rund_Edelstahl_BB_DIN_L.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Schlossrosette_Rund_Edelstahl_BB_DIN_L.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "12",
+       "translated_title": "DIN L",
+       "texts": [
+        {
+         "id": 9,
+         "language": "de_DE",
+         "title": "DIN L"
+        }
+       ]
+      },
+      {
+       "identifier": "modelDinR",
+       "title": null,
+       "attributedatatype": "model",
+       "values": [
+        {
+         "id": 40841,
+         "value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Schlossrosette_Rund_Edelstahl_BB_DIN_R.gltf",
+         "translated_value": "https://s3-fsn.scale.sc/lobo-home.pimcore.public/assets/Konfigurator/3D-Modelle/Optionen/Beschl%C3%A4ge/Rosetten/Rund/Schlossrosette_Rund_Edelstahl_BB_DIN_R.gltf",
+         "translations": []
+        }
+       ],
+       "attribute_id": "13",
+       "translated_title": "DIN R",
+       "texts": [
+        {
+         "id": 10,
+         "language": "de_DE",
+         "title": "DIN R"
+        }
+       ]
+      }
+     ],
+     "price": 0,
+     "netPrice": 0,
+     "priceFormatted": "0,00 €",
+     "stock": null,
+     "amount": 1,
+     "amount_is_selectable": false,
+     "detailImage": null,
+     "thumbnail": "/images/options/182044.png",
+     "hasTextinput": false,
+     "inputValidationType": null,
+     "inputText": null,
+     "hasPrice": true,
+     "hasNetPrice": true
+    }
+   ],
+   "optionsCount": 41,
+   "hiddenInFrontend": false,
+   "hiddenInPdf": false,
+   "creatorView": null,
+   "options": null,
+   "price": 0,
+   "netPrice": 0,
+   "priceFormatted": "0,00 €",
+   "netPriceFormatted": "0,00 €"
+  }
+ ],
+ "visualizationData": {
+  "sceneData": [
+   {
+    "params": null,
+    "model": null,
+    "files": []
+   },
+   {
+    "params": {
+     "material": {
+      "params": {
+       "map": "optiontextures/Weißlack_3.0.jpg"
+      }
+     }
+    },
+    "model": "visualization_component/creator/185599/components/doorkante/options/185757/Stumpfeinschlagend_Türblattkante_Weißlack_3.0_DIN_L.gltf",
+    "files": {
+     "Weißlack_3.0.jpg": "visualization_component/creator/185599/components/doorkante/options/185757/optiontextures/Weißlack_3.0.jpg"
+    }
+   },
+   {
+    "params": null,
+    "model": null,
+    "files": []
+   },
+   {
+    "params": null,
+    "model": "visualization_component/creator/185599/components/doorzubehoer/options/185791/Magnetschloss_kurz_Nirosta_DIN_L.gltf",
+    "files": []
+   },
+   {
+    "params": {
+     "material": {
+      "params": {
+       "materialName": "Türblatt",
+       "map": "/visualization_component/creator/185599/components/doorausfuehrung/options/185604/optiontextures/Weißlack_3.0.jpg"
+      }
+     }
+    },
+    "model": "visualization_component/creator/185599/components/doorausfuehrung/options/185604/Stumpfeinschlagende_Tür_DIN_L.gltf",
+    "files": {
+     "Weißlack_3.0.jpg": "visualization_component/creator/185599/components/doorausfuehrung/options/185604/optiontextures/Weißlack_3.0.jpg"
+    }
+   },
+   {
+    "params": {
+     "material": {
+      "params": {
+       "map": "optiontextures/Weißlack_3.0.jpg"
+      }
+     }
+    },
+    "model": "visualization_component/creator/185599/components/doorschlossbohrung/options/185751/Ohne_Schlüssellochbohrung_DIN_L.gltf",
+    "files": {
+     "Weißlack_3.0.jpg": "visualization_component/creator/185599/components/doorschlossbohrung/options/185751/optiontextures/Weißlack_3.0.jpg"
+    }
+   },
+   {
+    "params": null,
+    "model": null,
+    "files": []
+   }
+  ]
+ },
+ "designdata": null,
+ "information": {
+  "channelSettings": {
+   "id": "1",
+   "currencySymbol": "€",
+   "channel": "_default",
+   "globalDiscountPercentage": null,
+   "hidePrices": false
+  },
+  "languageSettings": {
+   "id": "2",
+   "iso": "de_DE",
+   "dateformat": "d.m.Y",
+   "pricedecimals": 2,
+   "decimalpoint": ",",
+   "thousandsseparator": ".",
+   "currencysymbolposition": "right",
+   "user_created_id": "0",
+   "numberdecimals": null
+  },
+  "settings": {
+   "visualizationcomponent": "layer",
+   "visualizationsettings": null,
+   "calculationmethod": "sumofall",
+   "shareurl": "http://localhost:10030/code:{code}",
+   "defaultmailsenderaddress": null,
+   "customsettings": null,
+   "max_zoom_2d": 2,
+   "custom_css": null,
+   "default_visualization_mode_label": "2d",
+   "show_item_identifier": false,
+   "call_to_action": "addToCart",
+   "configurations_client_restricted": false,
+   "clear_cache_on_translations_upload": true
+  },
+  "codeSnippets": [],
+  "validation_result": {
+   "valid": true,
+   "validationErrors": []
+  }
+ },
+ "customdata": {
+  "selectedAmounts": {
+   "185599": 1
+  },
+  "deliveryTimeValues": "{\"itemType\":1,\"deliveryTime\":1}"
+ },
+ "partslisthash": null,
+ "previewImageURL": null,
+ "configurationType": "defaultoptions",
+ "client": null,
+ "channel": null,
+ "language": null,
+ "calculationResult": null,
+ "date_created": {
+  "date": "2026-01-30 09:53:44.000000",
+  "timezone_type": 3,
+  "timezone": "UTC"
+ },
+ "license": "creator",
+ "finderResult": null,
+ "images": []
+}

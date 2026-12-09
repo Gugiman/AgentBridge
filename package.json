@@ -1,0 +1,25 @@
+{
+  "name": "agentbridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agentbridge": "bin/agentbridge"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test 'test/*.test.ts'",
+    "postinstall": "chmod +x node_modules/node-pty/prebuilds/darwin-*/spawn-helper 2>/dev/null || true"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "node-pty": "^1.1.0",
+    "ws": "^8.23.1",
+    "yaml": "^2.9.1"
+  },
+  "allowScripts": {
+    "node-pty@1.1.0": true
+  }
+}

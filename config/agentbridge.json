@@ -1,0 +1,6 @@
+{
+  "port": 4317,
+  "conversationsDir": "~/AgentBridge/conversations",
+  "defaultRounds": 8,
+  "commandTemplate": "claude --append-system-prompt-file ~/Anwendungen/claude-system-prompt.txt --append-subagent-system-prompt-file ~/Anwendungen/claude-system-prompt.txt --agent orchestrator"
+}

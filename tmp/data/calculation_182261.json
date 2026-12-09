@@ -1,0 +1,24 @@
+{
+ "total": 77.14000000000001,
+ "totalFormatted": "77,14 €",
+ "netTotal": 140,
+ "netTotalFormatted": "140,00 €",
+ "netTotalFromGrossTotal": 0,
+ "netTotalFromGrossTotalFormatted": "",
+ "vatRate": 0,
+ "positions": [
+  {
+   "title": "Glatte Tür CPL Weißlack 3.0 Designkante",
+   "calculationTypeIdentifier": "item",
+   "itemAmountDependent": true,
+   "declareSeparately": true,
+   "selectableByUser": false,
+   "selected": true,
+   "price": 153.91,
+   "priceFormatted": "153,91 €",
+   "priceNet": 0,
+   "priceNetFormatted": "0,00 €"
+  }
+ ],
+ "bulkSavings": []
+}
