@@ -6,11 +6,13 @@ export default function ConversationList({
   error,
   onOpen,
   onNew,
+  onTemplate,
 }: {
   items: ListItem[] | null;
   error: string;
   onOpen: (path: string) => void;
   onNew: () => void;
+  onTemplate: (path: string) => void;
 }) {
   return (
     <main className="container">
@@ -37,7 +39,7 @@ export default function ConversationList({
       {items === null && !error && <p className="muted">Lade …</p>}
       <ul className="cards">
         {items?.map(({ path, meta, openQuestions }) => (
-          <li key={path}>
+          <li key={path} className="conv-item">
             <button type="button" className="card conv-card" onClick={() => onOpen(path)}>
               <span className="conv-card-head">
                 <span className="conv-card-title">{meta.title}</span>
@@ -69,6 +71,16 @@ export default function ConversationList({
                   </span>
                 ))}
               </span>
+            </button>
+            {/* Sibling, not child, of the card button: nested buttons are invalid HTML. */}
+            <button
+              type="button"
+              className="btn btn-sm btn-ghost conv-template"
+              aria-label={`„${meta.title}“ als Vorlage für ein neues Gespräch`}
+              title="Neues Gespräch mit diesen Einstellungen"
+              onClick={() => onTemplate(path)}
+            >
+              Als Vorlage
             </button>
           </li>
         ))}

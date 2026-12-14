@@ -50,6 +50,13 @@ export interface NewParticipant {
   command?: string;
 }
 
+/** Settings of an existing conversation for prefilling a new one (without folder and session IDs). */
+export interface Template {
+  title: string;
+  maxRounds: number;
+  participants: NewParticipant[];
+}
+
 export type ServerMsg =
   | { type: 'conversation'; path: string; data: Conversation }
   | { type: 'output' | 'scrollback'; path: string; name: string; data: string }
@@ -123,6 +130,7 @@ export const api = {
   create: (body: { title: string; dir?: string; maxRounds?: number; participants: NewParticipant[] }) =>
     req<{ path: string; errors?: string[] }>('POST', '/api/conversations', body),
   get: (path: string) => req<Conversation>('GET', `/api/conversation?path=${q(path)}`),
+  template: (path: string) => req<Template>('GET', `/api/conversations/template?path=${q(path)}`),
   post: (path: string, body: string) => req<unknown>('POST', '/api/conversation/post', { path, body }),
   action: (path: string, action: 'skip' | 'extend' | 'abort', rounds?: number) =>
     req<unknown>('POST', '/api/conversation/action', { path, action, rounds }),

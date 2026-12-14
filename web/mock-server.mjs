@@ -158,6 +158,19 @@ const server = http.createServer(async (req, res) => {
       );
       return json(200, partial ? { path: p, errors: [`Session ${order[1]} konnte nicht starten: claude nicht gefunden`] } : { path: p });
     }
+    case 'GET /api/conversations/template':
+      if (!c) return json(404, { error: 'Gespräch nicht gefunden' });
+      return json(200, {
+        title: c.meta.title,
+        maxRounds: c.meta.max_rounds,
+        participants: c.meta.order.map((name, i) => ({
+          name,
+          project: c.meta.participants[name].project,
+          role: c.meta.participants[name].role,
+          goal: `Ziel von ${name} (Mock)`,
+          ...(i === 0 ? { command: 'claude --model opus' } : {}),
+        })),
+      });
     case 'GET /api/conversation':
       return c ? json(200, pub(c)) : json(404, { error: 'Gespräch nicht gefunden' });
     case 'POST /api/conversation/post': {

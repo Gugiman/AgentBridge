@@ -9,8 +9,8 @@ import {
   abort, conversationId, createConversation, extendRounds, FILE_NAME, openQuestions, postHuman, readConversation, skipTurn,
 } from './protocol.ts';
 import {
-  events, expandHome, REPO_DIR, resize, scrollback, sessionInfo, startSession, stopAll, stopSession,
-  writeInput, writeSessions,
+  conversationTemplate, events, expandHome, readSessions, REPO_DIR, resize, scrollback, sessionInfo, startSession, stopAll,
+  stopSession, writeInput, writeSessions,
 } from './sessions.ts';
 
 const CONFIG_DIR = join(REPO_DIR, 'config');
@@ -164,6 +164,10 @@ async function api(req: IncomingMessage, url: URL): Promise<unknown> {
     case 'GET /api/conversations': return listConversations();
     case 'POST /api/conversations': return create(await readBody(req));
     case 'GET /api/conversation': return conversationData(requireKnown(q('path')));
+    case 'GET /api/conversations/template': {
+      const path = requireKnown(q('path'));
+      return conversationTemplate(readConversation(path).meta, readSessions(path));
+    }
     case 'POST /api/conversation/post': {
       const b = await readBody(req);
       postHuman(requireKnown(b.path), String(b.body ?? ''));

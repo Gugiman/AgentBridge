@@ -427,6 +427,18 @@ textarea:focus-visible {
     border-color 0.15s,
     transform 0.15s;
 }
+.conv-item {
+  position: relative;
+}
+/* Room for the template button, which sits on top of the card as its sibling. */
+.conv-item .conv-card {
+  padding-bottom: 52px;
+}
+.conv-template {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+}
 .conv-card:hover {
   border-color: var(--border-strong);
   transform: translateY(-1px);

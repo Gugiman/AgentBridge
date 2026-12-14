@@ -11,7 +11,8 @@ type View = { kind: 'list' } | { kind: 'conversation'; path: string; notice?: st
 
 export default function App() {
   const [view, setView] = useState<View>({ kind: 'list' });
-  const [creating, setCreating] = useState(false);
+  // false = closed, true = empty dialog, string = path of the conversation used as template.
+  const [creating, setCreating] = useState<boolean | string>(false);
   const [authFailed, setAuthFailed] = useState(isAuthFailed);
   useEffect(() => onAuthFailed(() => setAuthFailed(true)), []);
   const home = () => setView({ kind: 'list' });
@@ -66,10 +67,12 @@ export default function App() {
           error={error}
           onOpen={(path) => setView({ kind: 'conversation', path })}
           onNew={() => setCreating(true)}
+          onTemplate={setCreating}
         />
       )}
       {creating && (
         <NewConversation
+          template={typeof creating === 'string' ? creating : undefined}
           onClose={() => setCreating(false)}
           onCreated={(path, notice) => {
             setCreating(false);

@@ -49,6 +49,21 @@ export function writeSessions(convPath: string, data: Record<string, SessionEntr
   writeFileSync(sessionsFile(convPath), JSON.stringify(data, null, 2) + '\n');
 }
 
+// Einstellungen eines Gesprächs als Vorlage für ein neues: Reihenfolge aus meta.order, ohne Session-ID.
+export function conversationTemplate(meta: Meta, sessions: Record<string, SessionEntry>) {
+  return {
+    title: meta.title,
+    maxRounds: meta.max_rounds,
+    participants: meta.order.map((name) => {
+      const s = sessions[name];
+      return {
+        name, project: meta.participants[name].project, role: meta.participants[name].role, goal: s?.goal ?? '',
+        ...(s?.command ? { command: s.command } : {}),
+      };
+    }),
+  };
+}
+
 export function renderPrompt(template: string, meta: Meta, name: string, convPath: string): string {
   const vars: Record<string, string> = {
     name,

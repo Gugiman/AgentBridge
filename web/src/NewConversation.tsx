@@ -34,7 +34,16 @@ function nameError(name: string, rows: Row[]) {
   return '';
 }
 
-export default function NewConversation({ onClose, onCreated }: { onClose: () => void; onCreated: (path: string, errors?: string[]) => void }) {
+export default function NewConversation({
+  template,
+  onClose,
+  onCreated,
+}: {
+  /** Path of a conversation whose title, rounds and participants prefill the form (not its folder). */
+  template?: string;
+  onClose: () => void;
+  onCreated: (path: string, errors?: string[]) => void;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [settings, setSettings] = useState<Settings | null>(null);
   const [title, setTitle] = useState('');
@@ -52,6 +61,23 @@ export default function NewConversation({ onClose, onCreated }: { onClose: () =>
     // showModal() focuses the first button (close); the title field is the useful start.
     d?.querySelector<HTMLInputElement>('#nc-t')?.focus();
     api.settings().then(setSettings, () => {});
+    if (template)
+      api.template(template).then(
+        (t) => {
+          setTitle(t.title);
+          setMaxRounds(String(t.maxRounds));
+          // New rows start with path state 'idle', so each ParticipantRow runs its live path check on mount.
+          setRows(
+            t.participants.map((p) => ({
+              ...emptyRow(),
+              ...p,
+              command: p.command ?? '',
+              showCommand: !!p.command,
+            })),
+          );
+        },
+        (e: Error) => setError(e.message),
+      );
   }, []);
 
   const update = (key: number, patch: Partial<Row>) =>
@@ -106,7 +132,7 @@ export default function NewConversation({ onClose, onCreated }: { onClose: () =>
     <dialog ref={dialog} className="modal" aria-labelledby="nc-title" onClose={onClose}>
       <form onSubmit={submit} noValidate>
         <header className="modal-head">
-          <h2 id="nc-title">Neues Gespräch</h2>
+          <h2 id="nc-title">{template ? 'Neues Gespräch (aus Vorlage)' : 'Neues Gespräch'}</h2>
           <button type="button" className="btn btn-icon btn-ghost" aria-label="Schließen" onClick={onClose}>
             ✕
           </button>
