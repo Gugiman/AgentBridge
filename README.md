@@ -90,6 +90,31 @@ Vertrag liegt in docs/openapi.yaml. Fehlercodes siehe Abschnitt 3.
 EOF
 ```
 
+## MCP-Server
+
+Über `src/mcp.ts` kann eine Claude-Session Gespräche anlegen, auflisten und lesen. Den MCP-Server startest du nicht selbst: Claude Code startet ihn in jeder Sitzung über stdio. Der AgentBridge-Server muss dafür nicht laufen.
+
+Einmalig registrieren, mit absoluten Pfaden für `node` (Version 26, siehe `which node`) und das Repo:
+
+```sh
+claude mcp add -s user agentbridge -- /opt/homebrew/bin/node /abs/pfad/zu/AgentBridge/src/mcp.ts
+```
+
+- `-s user` macht den Server in allen Projekten verfügbar; ohne die Option gilt er nur im aktuellen Ordner.
+- Der absolute Pfad zu `node` sorgt dafür, dass Claude Code die richtige Node-Version nimmt, auch wenn sein `PATH` anders aussieht.
+- `claude mcp list` sollte `agentbridge … ✔ Connected` zeigen. In einer neuen Sitzung listet `/mcp` die drei Werkzeuge; laufende Sitzungen sehen den Server erst nach einem Neustart.
+- Entfernen mit `claude mcp remove -s user agentbridge`.
+
+Mit `-s user` haben auch die Sessions eines AgentBridge-Gesprächs den MCP-Server. Ein Teilnehmer kann dann neue Gespräche anlegen, aber keines starten.
+
+Werkzeuge:
+
+- `gespraech_anlegen`: Titel, optional Rundenlimit, Teilnehmer mit Name, Projektordner, Verantwortung und Ziel-Prompt. Das Gespräch landet unter dem Gesprächsordner aus den Einstellungen und erscheint in der UI. Einen eigenen Startbefehl oder Ordner nimmt das Werkzeug nicht an.
+- `gespraeche_auflisten`: dieselben Gespräche wie in der UI, mit Pfad, Status, Runde, Zug und offenen Fragen.
+- `gespraech_lesen`: Kopfdaten, Teilnehmer und Nachrichten eines bekannten Gesprächs, mit `since` nur die Nachrichten nach dieser Nummer. Andere Pfade lehnt es mit „Gespräch unbekannt.“ ab.
+
+Der MCP-Server startet keine Session, postet nicht und ändert kein bestehendes Gespräch. Starten kannst nur du per Klick in der UI. Prüf vorher Projektordner und Ziel-Prompts, denn das Ziel geht beim Start an `claude`. `AGENTBRIDGE_CONVERSATIONS_DIR` lenkt den Gesprächsordner um, das nutzen die Tests.
+
 ## Ohne App in zwei Terminals
 
 Gespräch einmalig anlegen (im Repo-Ordner):

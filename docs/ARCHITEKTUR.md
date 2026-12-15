@@ -21,6 +21,7 @@
 - **protocol.ts:** die einzige Stelle, die die Gesprächsdatei schreibt. CLI und Server nutzen dieses Modul gemeinsam.
 - **cli.ts:** `post`, `wait` (Polling alle 2 s), `ask` und `status`. Es läuft auch ohne Server.
 - **sessions.ts:** ein PTY je Teilnehmer, Scrollback im Speicher (gekappt auf ca. 200 KB), Session-IDs und Ziel-Prompts in `sessions.json`.
+- **mcp.ts:** MCP-Server über stdio (zeilengetrenntes JSON-RPC 2.0, ohne SDK). Werkzeuge `gespraech_anlegen`, `gespraeche_auflisten` und `gespraech_lesen`. Anlegen nutzt `newConversation` aus `sessions.ts` wie `POST /api/conversations`, nimmt aber nur Titel, Rundenlimit und je Teilnehmer Name, Projekt, Rolle und Ziel an: kein `command` (liefe beim Start in einer Shell) und kein `dir` (nur unter `conversationsDir`). Lesen ist auf bekannte Gespräche begrenzt (`requireKnown`) und schreibt nichts, auch kein `seen`. Starten bleibt beim Menschen in der UI.
 - **server.ts:** REST, WebSocket, Dateiüberwachung und Auslieferung von `web/dist` mit SPA-Fallback.
   - WS vom Client: `subscribe`, `unsubscribe`, `input`, `resize`.
   - WS vom Server: `conversation`, `output`, `scrollback`, `session`, außerdem `error` (`{type:'error', path, message}`, wenn `subscribe` fehlschlägt).
