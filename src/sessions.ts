@@ -1,15 +1,18 @@
 // PTY-Sessions je Teilnehmer: Start, Resume, Ein-/Ausgabe, Scrollback.
 import { randomUUID } from 'node:crypto';
 import { EventEmitter } from 'node:events';
-import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pty from 'node-pty';
-import { readConversation, type Meta } from './protocol.ts';
+import { conversationId, createConversation, FILE_NAME, openQuestions, readConversation, type Meta } from './protocol.ts';
 
 export const REPO_DIR = fileURLToPath(new URL('..', import.meta.url));
 const BIN_DIR = join(REPO_DIR, 'bin');
+export const CONFIG_DIR = join(REPO_DIR, 'config');
+export const LOCAL_SETTINGS = join(CONFIG_DIR, 'settings.local.json');
+export const KNOWN_FILE = join(CONFIG_DIR, 'known.local.json');
 const SCROLLBACK_MAX = 200_000;
 // Abrechnung nur über den Login, nicht per Schlüssel oder Cloud-Anbieter.
 // Dazu die Kennungen der Claude-Session, aus der der Server evtl. gestartet wurde: Sonst hält sich claude für
@@ -40,6 +43,10 @@ const key = (path: string, name: string) => `${path}\0${name}`;
 export const shellQuote = (s: string) => `'${s.replace(/'/g, `'\\''`)}'`;
 export const expandHome = (p: string) => (p === '~' || p.startsWith('~/') ? homedir() + p.slice(1) : p);
 
+export interface Settings { port: number; conversationsDir: string; defaultRounds: number; commandTemplate: string }
+export const readJson = (f: string, fallback: unknown = undefined) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : fallback);
+export const settings = (): Settings => ({ ...readJson(join(CONFIG_DIR, 'agentbridge.json')), ...readJson(LOCAL_SETTINGS, {}) });
+
 const sessionsFile = (convPath: string) => join(dirname(convPath), 'sessions.json');
 export function readSessions(convPath: string): Record<string, SessionEntry> {
   const f = sessionsFile(convPath);
@@ -47,6 +54,56 @@ export function readSessions(convPath: string): Record<string, SessionEntry> {
 }
 export function writeSessions(convPath: string, data: Record<string, SessionEntry>): void {
   writeFileSync(sessionsFile(convPath), JSON.stringify(data, null, 2) + '\n');
+}
+
+// Bekannt: alle Unterordner von conversationsDir mit conversation.md, dazu die Pfade aus known.local.json.
+export function knownPaths(conversationsDir = settings().conversationsDir): string[] {
+  const dir = expandHome(conversationsDir);
+  const fromDir = existsSync(dir)
+    ? readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => join(dir, d.name, FILE_NAME))
+    : [];
+  return [...new Set([...fromDir, ...readJson(KNOWN_FILE, [])])].filter((p) => existsSync(p));
+}
+
+export function requireKnown(p: unknown, conversationsDir?: string): string {
+  const path = resolve(expandHome(String(p ?? '')));
+  if (!knownPaths(conversationsDir).includes(path)) throw Object.assign(new Error('Gespräch unbekannt.'), { status: 404 });
+  return path;
+}
+
+export function listConversations(conversationsDir?: string) {
+  return knownPaths(conversationsDir).flatMap((path) => {
+    try {
+      const { meta, messages } = readConversation(path);
+      return [{ path, meta, openQuestions: openQuestions(messages).length, mtime: statSync(path).mtimeMs }];
+    } catch {
+      return [];
+    }
+  }).sort((a, b) => b.mtime - a.mtime).map(({ mtime, ...rest }) => rest);
+}
+
+// Legt Gespräch und sessions.json an, startet aber keine Session. Ohne b.dir unter conversationsDir, bei Kollision mit -2, -3 …
+export function newConversation(b: any, s: { conversationsDir: string; defaultRounds: number }): string {
+  const list: any[] = Array.isArray(b.participants) ? b.participants : [];
+  if (!list.length) throw new Error('Mindestens ein Teilnehmer ist nötig.');
+  const participants = list.map((p) => {
+    const project = resolve(expandHome(String(p.project ?? '')));
+    if (!p.project || !existsSync(project) || !statSync(project).isDirectory()) throw new Error(`Projektordner fehlt: ${p.project ?? ''}`);
+    return { name: p.name, project, role: String(p.role ?? '') };
+  });
+  let dir = b.dir ? resolve(expandHome(String(b.dir))) : '';
+  if (!dir) {
+    const base = join(expandHome(s.conversationsDir), conversationId(String(b.title ?? '')));
+    dir = base;
+    for (let i = 2; existsSync(join(dir, FILE_NAME)); i++) dir = `${base}-${i}`;
+  }
+  const path = createConversation({
+    dir, title: b.title, participants, maxRounds: b.maxRounds == null || b.maxRounds === '' ? s.defaultRounds : Number(b.maxRounds),
+  });
+  writeSessions(path, Object.fromEntries(list.map((p) => [p.name, {
+    sessionId: '', goal: String(p.goal ?? ''), ...(p.command?.trim() ? { command: p.command.trim() } : {}),
+  }])));
+  return path;
 }
 
 // Einstellungen eines Gesprächs als Vorlage für ein neues: Reihenfolge aus meta.order, ohne Session-ID.

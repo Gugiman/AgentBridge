@@ -1,29 +1,20 @@
 // HTTP + WebSocket-Server, nur auf 127.0.0.1.
 import { randomBytes, timingSafeEqual } from 'node:crypto';
-import { createReadStream, existsSync, readdirSync, readFileSync, statSync, watch, writeFileSync, type FSWatcher } from 'node:fs';
+import { createReadStream, existsSync, readFileSync, statSync, watch, writeFileSync, type FSWatcher } from 'node:fs';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { dirname, extname, join, resolve, sep } from 'node:path';
 import { pipeline } from 'node:stream';
 import { WebSocketServer, WebSocket } from 'ws';
+import { abort, extendRounds, FILE_NAME, postHuman, readConversation, skipTurn } from './protocol.ts';
 import {
-  abort, conversationId, createConversation, extendRounds, FILE_NAME, openQuestions, postHuman, readConversation, skipTurn,
-} from './protocol.ts';
-import {
-  conversationTemplate, events, expandHome, readSessions, REPO_DIR, resize, scrollback, sessionInfo, startSession, stopAll,
-  stopSession, writeInput, writeSessions,
+  conversationTemplate, events, expandHome, KNOWN_FILE, listConversations, LOCAL_SETTINGS, newConversation, readJson, readSessions,
+  REPO_DIR, requireKnown, resize, scrollback, sessionInfo, settings, startSession, stopAll, stopSession, writeInput,
 } from './sessions.ts';
 
-const CONFIG_DIR = join(REPO_DIR, 'config');
-const LOCAL_SETTINGS = join(CONFIG_DIR, 'settings.local.json');
-const KNOWN_FILE = join(CONFIG_DIR, 'known.local.json');
 const PROMPT_DEFAULT = join(REPO_DIR, 'templates', 'protocol.de.md');
 const PROMPT_LOCAL = join(REPO_DIR, 'templates', 'protocol.local.md');
 const DIST = join(REPO_DIR, 'web', 'dist');
 
-interface Settings { port: number; conversationsDir: string; defaultRounds: number; commandTemplate: string }
-
-const readJson = (f: string, fallback: unknown = undefined) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : fallback);
-const settings = (): Settings => ({ ...readJson(join(CONFIG_DIR, 'agentbridge.json')), ...readJson(LOCAL_SETTINGS, {}) });
 const protocolTemplate = () => readFileSync(existsSync(PROMPT_LOCAL) ? PROMPT_LOCAL : PROMPT_DEFAULT, 'utf8');
 const httpError = (status: number, message: string) => Object.assign(new Error(message), { status });
 
@@ -46,20 +37,6 @@ const hostOk = (req: IncomingMessage) => HOSTS.includes(req.headers.host ?? '');
 
 // ---------- Gespräche ----------
 
-function knownPaths(): string[] {
-  const dir = expandHome(settings().conversationsDir);
-  const fromDir = existsSync(dir)
-    ? readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => join(dir, d.name, FILE_NAME))
-    : [];
-  return [...new Set([...fromDir, ...readJson(KNOWN_FILE, [])])].filter((p) => existsSync(p));
-}
-
-function requireKnown(p: unknown): string {
-  const path = resolve(expandHome(String(p ?? '')));
-  if (!knownPaths().includes(path)) throw httpError(404, 'Gespräch unbekannt.');
-  return path;
-}
-
 function remember(path: string): void {
   const known: string[] = readJson(KNOWN_FILE, []);
   if (!known.includes(path)) writeFileSync(KNOWN_FILE, JSON.stringify([...known, path], null, 2) + '\n');
@@ -74,43 +51,13 @@ const start = (path: string, name: string, resume: boolean) =>
   startSession({ convPath: path, name, resume, commandTemplate: settings().commandTemplate, protocolTemplate: protocolTemplate() });
 
 function create(b: any) {
-  const s = settings();
-  const list: any[] = Array.isArray(b.participants) ? b.participants : [];
-  if (!list.length) throw new Error('Mindestens ein Teilnehmer ist nötig.');
-  const participants = list.map((p) => {
-    const project = resolve(expandHome(String(p.project ?? '')));
-    if (!p.project || !existsSync(project) || !statSync(project).isDirectory()) throw new Error(`Projektordner fehlt: ${p.project ?? ''}`);
-    return { name: p.name, project, role: String(p.role ?? '') };
-  });
-  let dir = b.dir ? resolve(expandHome(String(b.dir))) : '';
-  if (!dir) {
-    const base = join(expandHome(s.conversationsDir), conversationId(String(b.title ?? '')));
-    dir = base;
-    for (let i = 2; existsSync(join(dir, FILE_NAME)); i++) dir = `${base}-${i}`;
-  }
-  const path = createConversation({
-    dir, title: b.title, participants, maxRounds: b.maxRounds == null || b.maxRounds === '' ? s.defaultRounds : Number(b.maxRounds),
-  });
-  writeSessions(path, Object.fromEntries(list.map((p) => [p.name, {
-    sessionId: '', goal: String(p.goal ?? ''), ...(p.command?.trim() ? { command: p.command.trim() } : {}),
-  }])));
+  const path = newConversation(b, settings());
   remember(path);
   const errors: string[] = [];
-  for (const p of participants) {
+  for (const p of b.participants) {
     try { start(path, p.name, false); } catch (e) { errors.push(`${p.name}: ${(e as Error).message}`); }
   }
   return errors.length ? { path, errors } : { path };
-}
-
-function listConversations() {
-  return knownPaths().flatMap((path) => {
-    try {
-      const { meta, messages } = readConversation(path);
-      return [{ path, meta, openQuestions: openQuestions(messages).length, mtime: statSync(path).mtimeMs }];
-    } catch {
-      return [];
-    }
-  }).sort((a, b) => b.mtime - a.mtime).map(({ mtime, ...rest }) => rest);
 }
 
 function getSettings() {
