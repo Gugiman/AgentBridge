@@ -4,9 +4,10 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { type Meta } from '../src/protocol.ts';
+import { createConversation, type Meta } from '../src/protocol.ts';
 import {
-  buildCommand, conversationTemplate, readSessions, sessionEnv, shellQuote, STRIPPED_ENV, writeSessions,
+  buildCommand, conversationTemplate, events, readSessions, resize, sessionEnv, shellQuote, startSession, stopSession,
+  STRIPPED_ENV, writeInput, writeSessions,
 } from '../src/sessions.ts';
 
 // Die Shell soll jedes Argument unverändert zurückgeben.
@@ -66,6 +67,37 @@ test('conversationTemplate: Reihenfolge aus meta.order, Ziel und Befehl aus sess
     });
     assert.ok(!JSON.stringify(t).includes('geheim'));
   } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('PTY startet mit der vorher gemeldeten Größe und folgt einem Resize im Lauf', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'agentbridge-pty-'));
+  let out = '';
+  const onOutput = (_p: string, n: string, data: string) => { if (n === 'a') out += data; };
+  const until = (re: RegExp) => new Promise<void>((ok, fail) => {
+    const t0 = Date.now();
+    const tick = () => (re.test(out) ? ok() : Date.now() - t0 > 10_000 ? fail(new Error(`Zeitüberschreitung: ${JSON.stringify(out)}`)) : setTimeout(tick, 20));
+    tick();
+  });
+  events.on('output', onOutput);
+  let conv = '';
+  try {
+    conv = createConversation({ dir, title: 'PTY', maxRounds: 1, participants: [{ name: 'a', project: dir, role: '' }] });
+    resize(conv, 'a', 87.6, 23.2); // ohne laufende Session: merken statt verwerfen
+    resize(conv, 'a', Number.NaN, 0); // ungültig: ändert nichts
+    startSession({
+      convPath: conv, name: 'a', resume: false, protocolTemplate: '',
+      commandTemplate: `bash -c 'echo "G1 $(stty size)"; read x; echo "G2 $(stty size)"' _`,
+    });
+    await until(/G1 23 87/);
+    resize(conv, 'a', 101, 40);
+    writeInput(conv, 'a', '\r');
+    await until(/G2 40 101/);
+    await until(/Prozess beendet/);
+  } finally {
+    stopSession(conv, 'a'); // sonst hält ein hängender PTY den Testlauf offen
+    events.off('output', onOutput);
     rmSync(dir, { recursive: true, force: true });
   }
 });

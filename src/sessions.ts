@@ -38,6 +38,8 @@ interface Live { proc: pty.IPty; scrollback: string; running: boolean }
 // 'output' (path, name, data) und 'session' (path, name, running)
 export const events = new EventEmitter();
 const live = new Map<string, Live>();
+// Zuletzt gemeldete Terminalgröße je Teilnehmer, auch ohne laufende Session, damit der Start sie übernimmt.
+const sizes = new Map<string, { cols: number; rows: number }>();
 const key = (path: string, name: string) => `${path}\0${name}`;
 
 export const shellQuote = (s: string) => `'${s.replace(/'/g, `'\\''`)}'`;
@@ -187,7 +189,8 @@ export function startSession(o: { convPath: string; name: string; resume: boolea
   });
 
   // Login-Shell für PATH aus .zprofile, ohne -i, damit Aliase aus .zshrc nicht doppelt greifen.
-  const proc = pty.spawn('/bin/zsh', ['-lc', cmd], { name: 'xterm-256color', cols: 120, rows: 32, cwd: p.project, env });
+  const { cols, rows } = sizes.get(k) ?? { cols: 120, rows: 32 };
+  const proc = pty.spawn('/bin/zsh', ['-lc', cmd], { name: 'xterm-256color', cols, rows, cwd: p.project, env });
   const s: Live = { proc, scrollback: live.get(k)?.scrollback ?? '', running: true };
   live.set(k, s);
   const emit = (data: string) => {
@@ -230,8 +233,13 @@ export function writeInput(convPath: string, name: string, data: string): void {
 }
 
 export function resize(convPath: string, name: string, cols: number, rows: number): void {
-  const s = live.get(key(convPath, name));
-  if (s?.running && cols > 0 && rows > 0) s.proc.resize(Math.floor(cols), Math.floor(rows));
+  const ok = (n: number) => Number.isFinite(n) && n >= 1 && n <= 1000;
+  if (!ok(cols) || !ok(rows)) return;
+  const k = key(convPath, name);
+  const size = { cols: Math.floor(cols), rows: Math.floor(rows) };
+  sizes.set(k, size);
+  const s = live.get(k);
+  if (s?.running) s.proc.resize(size.cols, size.rows);
 }
 
 export function stopAll(): void {

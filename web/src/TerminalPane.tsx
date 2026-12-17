@@ -73,6 +73,9 @@ export default function TerminalPane(p: PaneProps) {
         term.write(m.data);
         size = ''; // the server may have restarted the PTY with a default size
         refit();
+      } else if (m.type === 'session' && m.running) {
+        size = ''; // a fresh PTY may have started before the server knew our size
+        refit();
       }
     });
     return () => {
